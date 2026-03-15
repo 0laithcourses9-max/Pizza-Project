@@ -1,0 +1,11 @@
+C:\Users\SPCC\source\repos\PizzaForm\bin\Debug\PizzaForm.exe.config
+C:\Users\SPCC\source\repos\PizzaForm\bin\Debug\PizzaForm.exe
+C:\Users\SPCC\source\repos\PizzaForm\bin\Debug\PizzaForm.pdb
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.csproj.AssemblyReference.cache
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.Form1.resources
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.Properties.Resources.resources
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.csproj.GenerateResource.cache
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.csproj.CoreCompileInputs.cache
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.exe
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.pdb
+C:\Users\SPCC\source\repos\PizzaForm\obj\Debug\PizzaForm.exe.config
